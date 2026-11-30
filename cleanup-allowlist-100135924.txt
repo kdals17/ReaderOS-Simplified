@@ -1,0 +1,9 @@
+# onn. 100135924 / mid7021_mq / Android 14 only.
+# These four optional media/game apps were disabled in the archived
+# readeros-lite-phase1 workflow. Core Android, Settings, launchers, accessibility,
+# networking, package installation, Play services, and KOReader are excluded.
+# Google Play Books is supported as a ReaderOS reader and must stay enabled.
+com.google.android.apps.youtube.music
+com.google.android.youtube
+com.google.android.play.games
+com.google.android.videos

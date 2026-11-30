@@ -1,0 +1,19 @@
+# Local signing material and generated builds
+build/
+dist/
+*.jks
+*.keystore
+*signing-pass*.txt
+*.apk
+*.apk.idsig
+*.tar.gz
+
+# Device evidence and private development snapshots
+test-results/
+archive/
+checkpoints/
+local.properties
+
+# Local test caches
+__pycache__/
+*.pyc
