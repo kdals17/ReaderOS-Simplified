@@ -1,5 +1,11 @@
 # ReaderOS Simplified
 
+## Official Project
+
+ReaderOS Simplified is an independently developed, AI-assisted and human-directed project created by Kyle Dal Santo as part of dals_vibes. It began as a personal experiment to turn an inexpensive Android tablet into a more focused reading device.
+
+This repository is the official public home for ReaderOS Simplified, its free releases, installation instructions, and development history. The project is available free of charge under the [MIT license](LICENSE). If you encounter a paid third-party distribution, the original project and installation files are available here for free. See [Project identity](docs/PROJECT_IDENTITY.md) for attribution and distribution details.
+
 ReaderOS turns a compatible stock Android tablet into a quiet reading space. It is a **Home launcher**, not a replacement operating system: Android Settings, Wi-Fi, your other apps, and the ordinary system navigation remain available. The screen has a large **Read** button, optional reader favorites, **Send Books over Wi-Fi**, and **ReaderOS Settings**.
 
 ReaderOS was tested on an onn 7-inch Android 14 tablet. The installer requires Android 11 or newer; other devices may behave differently. [Compatibility notes](docs/COMPATIBILITY.md) explain the evidence and limits.
@@ -33,6 +39,16 @@ Use [Feedback](docs/FEEDBACK.md) for questions, bug reports, device compatibilit
 
 ReaderOS v1.0 is a completed community resource. Commercial reader launches have not all been physically verified. The [security and privacy notes](docs/SECURITY_PRIVACY.md) describe local transfer and storage permissions.
 
+## Support the Project
+
+ReaderOS Simplified is free. You can support it by starring this repository, sharing it, reporting device compatibility, contributing fixes or documentation, and offering feedback or suggestions through [community channels](docs/FEEDBACK.md). Voluntary sponsorship options may be added in the future.
+
+## Commercial Inquiries
+
+I am open to discussing collaborations that help bring affordable, reading-focused devices to more people, including manufacturer or retailer partnerships, hardware integration and compatibility testing, customized Android experiences, factory installation and onboarding, commercial development and technical support, official project branding, and content or product partnerships through dals_vibes. The existing code remains available for commercial use under the MIT license.
+
+A private business contact channel has not yet been published. Please wait for the creator to add one before sending a confidential proposal; public issues and Discussions are for community conversation.
+
 ## Documentation
 
 ### Getting started
@@ -57,6 +73,7 @@ ReaderOS v1.0 is a completed community resource. Commercial reader launches have
 - [Engineering and visual reports](docs/engineering/)
 - [Contributing](CONTRIBUTING.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Project identity and attribution](docs/PROJECT_IDENTITY.md)
 
 ## ReaderOS Screenshots
 
