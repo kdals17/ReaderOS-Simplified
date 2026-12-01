@@ -6,10 +6,13 @@ ReaderOS was tested on an onn 7-inch Android 14 tablet. The installer requires A
 
 ## Download and install
 
-- [Complete v1.0 installation kit](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0-kit.tar.gz) · [SHA-256 checksum](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0-kit.sha256)
-- [Standalone APK](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0.apk) · [SHA-256 checksum](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0.sha256)
+**Option A — Direct APK installation (recommended).** On an Android 11 or newer tablet, download the [official v1.0 APK](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0.apk) and follow the [Android guide](docs/INSTALL_ANDROID.md). No computer or USB debugging is required. This installation path is **NOT TESTED**.
 
-The kit contains a desktop ADB installer, rollback and optional cleanup scripts, and the signed APK. It does not include KOReader or books. Start with [Quick Start](docs/QUICK_START.md); use the detailed [installation guide](docs/INSTALLATION.md) if ADB is new to you. No root, bootloader changes, flashing, or firmware changes are needed.
+**Option B — Windows 10/11 installation.** Use Google's platform-tools and a USB data cable with the same [APK](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0.apk). Follow the [Windows guide](docs/INSTALL_WINDOWS.md). This method is **NOT TESTED**.
+
+**Option C — Advanced Linux installation.** Download the [complete v1.0 kit](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0-kit.tar.gz) and its [checksum](https://github.com/kdals17/ReaderOS-Simplified/releases/download/v1.0/ReaderOS-Simple-v1.0-kit.sha256). Follow the [Linux installation guide](docs/INSTALLATION.md). The kit adds checksum and signature checks, ADB installation, optional compatible KOReader APK handling, rollback, and optional device-specific cleanup. Cleanup is not needed to use ReaderOS.
+
+ReaderOS is a **Home launcher**, not a replacement Android operating system. It does not include KOReader or books. [Quick Start](docs/QUICK_START.md) compares the paths; [uninstall instructions](docs/UNINSTALL.md) explain how to restore the original Home screen. No root or firmware changes are needed.
 
 ## Your first read
 
@@ -35,8 +38,10 @@ ReaderOS v1.0 is a completed community resource. Commercial reader launches have
 ### Getting started
 
 - [Quick Start](docs/QUICK_START.md)
+- [Direct Android APK installation](docs/INSTALL_ANDROID.md)
+- [Windows 10/11 installation](docs/INSTALL_WINDOWS.md)
 - [First-time tutorial](docs/TUTORIAL.md)
-- [Installation for first-time ADB users](docs/INSTALLATION.md)
+- [Advanced Linux installation](docs/INSTALLATION.md)
 - [Uninstall and recovery](docs/UNINSTALL.md)
 
 ### Using and adapting ReaderOS

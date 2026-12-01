@@ -1,6 +1,8 @@
-# Installation for first-time ADB users
+# Advanced Linux/Bazzite installation
 
 ReaderOS is an Android Home app. Installation does not remove Android, your old launcher, books, or reader history. The installer updates an existing ReaderOS installation in place.
+
+Most users can use the [direct Android APK guide](INSTALL_ANDROID.md); [Windows users](INSTALL_WINDOWS.md) can install with platform-tools alone. This Linux kit provides checksum and signing-certificate checks, ADB installation, optional compatible KOReader APK handling, rollback, and optional device-specific cleanup. Cleanup is separate and unnecessary for normal ReaderOS use.
 
 ## Before you start
 
