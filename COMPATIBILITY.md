@@ -1,13 +1,11 @@
-# Compatibility notes — v1.0
+# Compatibility and tested devices
 
-- APK package: `com.readeros.simple`, version code 8, min Android API 30 (Android 11), target API 32, compiled against API 37. The APK is Java-only with no native libraries. The installer checks Android API level and the ABI of an optional KOReader APK.
-- **Physically verified:** v0.3 on one onn 7-inch Android 14 tablet for installation, five-reader detection display, KOReader primary/favorite launch, Settings → Home, and QR generation. v0.2 physically verified EPUB/PDF transfer and reading-position persistence.
-- **Expected from API inspection, not device verified:** stock Android 11 and later with HOME selection, package visibility declarations, and the all-files permission page. No ARMv7, ARM64, x86, or x86_64 compatibility claim is made beyond the APK's lack of native code and the tested device. Test any intended hardware before adding it to a supported-device list.
-- Android package visibility is limited to the six package IDs for the five supported reader choices. [Android's package visibility guide](https://developer.android.com/training/package-visibility/declaring) describes this `<queries>` approach. The main Read action uses the normal package launch intent described by [PackageManager](https://developer.android.com/reference/android/content/pm/PackageManager#getLaunchIntentForPackage(java.lang.String)).
-- ReaderOS requests Android's broad all-files access only to receive books into shared `/Books`. Reading-app launching works when this permission is denied. The permission and Settings action are documented by [Android's storage guidance](https://developer.android.com/training/data-storage/manage-all-files). The public ADB kit does not silently grant it.
-- Android 15 blocks new installation of apps targeting below API 24; ReaderOS targets API 32, but Android 15 runtime behavior remains untested. See [Android 15 behavior changes](https://developer.android.com/about/versions/15/behavior-changes-all).
-- Android developer verification rules began rolling out to selected stores and regions in September 2026. [Google's FAQ](https://developer.android.com/developer-verification/guides/faq) states ADB installs continue to work as usual; broader non-ADB public distribution may require developer registration or the user advanced flow. This kit uses ADB. Registration status has not been verified.
-- The receiving server binds to the detected Wi-Fi IPv4 address. It needs that interface and reachable local networking; guest Wi-Fi isolation or a firewall can block transfer. If Wi-Fi changes, restart Send Books for a new link.
-- UI uses dp/sp sizing and scrollable layouts for portrait-first tablets. Small-screen and large-font runtime appearance still needs device checks beyond the onn tablet.
+ReaderOS v1.0 is a Java-only launcher APK (`com.readeros.simple`, version code 8). It requires Android 11 (API 30) or newer. The installer checks Android version and, when an original KOReader APK is supplied, its CPU architecture. ReaderOS was built against Android API 37 and targets API 32.
 
-The onn Android 14 tablet and a disposable Android 37 emulator supplied the release evidence; other devices remain unverified.
+| Environment | Evidence |
+|---|---|
+| onn 7-inch model 100135924, Android 14 | Home and Settings, preferred reader and favorites, KOReader launch, EPUB/PDF transfer, reading-position and reboot persistence, visual review passed. |
+| Disposable Android 37 emulator | Installation, Home selection, preference retention, rollback/reinstall, old Home restoration, cleanup guard, selective fixture restoration, repeated rollback passed. |
+| Other stock Android tablets | Not physically verified. Home selection, storage permissions, Wi-Fi behavior, and installed reader availability vary. |
+
+Kindle, Libby, Google Play Books, and Moon+ Reader have not all been physically launch-tested. Transfer saves local files to `/storage/emulated/0/Books`; commercial readers may not import them. Cleanup is restricted to the verified onn profile and is optional. Recovery was tested on the emulator, not the physical onn tablet.

@@ -1,0 +1,51 @@
+name: Device compatibility report
+description: Share tested results for a stock Android tablet
+title: "[Device] "
+body:
+  - type: markdown
+    attributes:
+      value: "Report only steps you actually tested. Do not post serial numbers or device IDs."
+  - type: input
+    id: model
+    attributes:
+      label: Tablet manufacturer and model
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+    validations:
+      required: true
+  - type: textarea
+    id: installation
+    attributes:
+      label: Installation method and result
+      placeholder: "ADB kit, manual APK, etc."
+    validations:
+      required: true
+  - type: textarea
+    id: home
+    attributes:
+      label: Home launcher behavior
+    validations:
+      required: true
+  - type: textarea
+    id: readers
+    attributes:
+      label: Reader applications actually tested
+  - type: textarea
+    id: transfer
+    attributes:
+      label: Wi-Fi EPUB/PDF transfer results
+  - type: textarea
+    id: recovery
+    attributes:
+      label: Recovery or rollback results, if tested
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Overall outcome
+      options: [Working, Partially working, Not working]
+    validations:
+      required: true

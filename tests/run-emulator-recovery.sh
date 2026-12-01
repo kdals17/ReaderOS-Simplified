@@ -15,7 +15,7 @@ while (($#)); do
         *) usage >&2; fail "unknown argument: $1";;
     esac
 done
-[[ "$SERIAL" =~ ^emulator-[0-9]+$ && "$SERIAL" != 592424212179755 ]] || fail 'explicit emulator serial required; physical devices are forbidden'
+[[ "$SERIAL" =~ ^emulator-[0-9]+$ ]] || fail 'explicit emulator serial required; physical devices are forbidden'
 [[ -n "$AVD" && -f "$KOREADER" ]] || { usage >&2; fail 'AVD name and original KOReader APK are required'; }
 SDK="${ANDROID_HOME:-$HOME/Android/Sdk}"
 JDK="${JAVA_HOME:-$HOME/Applications/android-studio/jbr}"

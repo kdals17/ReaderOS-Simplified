@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a reproducible ReaderOS or installer problem
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post serial numbers, device IDs, passwords, transfer links, personal book titles, or unredacted logs."
+  - type: input
+    id: device
+    attributes:
+      label: Device manufacturer and model
+      placeholder: "Example: onn 7-inch 100135924"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+    validations:
+      required: true
+  - type: input
+    id: readeros
+    attributes:
+      label: ReaderOS version
+      placeholder: "v1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant redacted logs (optional)
+      description: Remove personal and device identifiers before posting.

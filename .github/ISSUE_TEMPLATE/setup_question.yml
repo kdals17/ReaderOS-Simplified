@@ -1,0 +1,13 @@
+name: Setup question
+description: Ask the community about installation or basic use
+title: "[Question] "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post serial numbers, device IDs, passwords, personal book titles, or unredacted logs."
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do, and where are you stuck?
+    validations:
+      required: true

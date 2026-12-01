@@ -1,0 +1,17 @@
+name: Feature suggestion
+description: Share an idea for community forks; no implementation is promised
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "ReaderOS v1.0 is complete. Suggestions may inspire community forks; there is no planned feature backlog."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What problem would it solve?
