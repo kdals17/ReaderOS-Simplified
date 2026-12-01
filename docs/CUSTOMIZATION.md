@@ -13,4 +13,4 @@ To build, install Java, Android SDK platform API 37 and build-tools 36.0.0. The 
 
 Independently signed forks cannot update the official APK in place. You may need to select your old Home app, uninstall official ReaderOS, and then install your fork; backup or record ReaderOS preferences first. Reader apps, books and reading history live outside ReaderOS. Give a fork a distinct package name if it will coexist with the official release.
 
-Verify your APK, manifest, signer, and installation kit before sharing. Never commit or distribute the official signing key or your own private key. Respect [the project license](LICENSE) and [third-party notice](THIRD_PARTY_NOTICES.md).
+Verify your APK, manifest, signer, and installation kit before sharing. Never commit or distribute the official signing key or your own private key. Respect [the project license](../LICENSE) and [third-party notice](../THIRD_PARTY_NOTICES.md).

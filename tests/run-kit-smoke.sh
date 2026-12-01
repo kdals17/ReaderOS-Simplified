@@ -3,13 +3,14 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 fixture="$(mktemp -d)"
 trap 'rm -rf "$fixture"' EXIT
+export RELEASE_OUTPUT_DIR="$fixture/release"
 ./package-kit.sh >/dev/null
-sha256sum -c dist/ReaderOS-Simple-v1.0-kit.sha256 >/dev/null
-sha256sum -c dist/SHA256SUMS-v1.0 >/dev/null
-tar -xzf dist/ReaderOS-Simple-v1.0-kit.tar.gz -C "$fixture"
+sha256sum -c "$RELEASE_OUTPUT_DIR/ReaderOS-Simple-v1.0-kit.sha256" >/dev/null
+sha256sum -c "$RELEASE_OUTPUT_DIR/SHA256SUMS-v1.0" >/dev/null
+tar -xzf "$RELEASE_OUTPUT_DIR/ReaderOS-Simple-v1.0-kit.tar.gz" -C "$fixture"
 kit="$fixture/readeros-simple-v1.0"
-[[ -f "$kit/V1_ENGINEERING_REPORT.md" && ! -e "$kit/build/readeros-signing.jks" ]]
-if tar -tzf dist/ReaderOS-Simple-v1.0-kit.tar.gz | grep -E 'ReaderOS-Simple-v0\.|\.jks|archive/|/src/|/tests/'; then
+[[ -f "$kit/docs/engineering/V1_ENGINEERING_REPORT.md" && -f "$kit/docs/QUICK_START.md" && ! -e "$kit/build/readeros-signing.jks" ]]
+if tar -tzf "$RELEASE_OUTPUT_DIR/ReaderOS-Simple-v1.0-kit.tar.gz" | grep -E 'ReaderOS-Simple-v0\.|\.jks|archive/|/src/|/tests/'; then
     echo 'Kit unexpectedly contains development or old release artifact' >&2; exit 1
 fi
 export MOCK_STATE="$fixture/device" ADB="$PWD/tests/mock-adb.sh"

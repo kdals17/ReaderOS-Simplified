@@ -29,10 +29,10 @@ The tutorial requires actual v1.0 device screenshots before this section can ill
 ## Interface Gallery
 
 ### Home
-![ReaderOS Home](docs/screenshots/home.png)
+![ReaderOS Home](screenshots/home.png)
 
 ### Reader Settings
-![ReaderOS Settings](docs/screenshots/settings.png)
+![ReaderOS Settings](screenshots/settings.png)
 
 ### Send Books
-![ReaderOS Send Books — transfer details redacted](docs/screenshots/send-books.png)
+![ReaderOS Send Books — transfer details redacted](screenshots/send-books.png)
