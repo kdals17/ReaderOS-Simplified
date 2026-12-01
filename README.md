@@ -29,3 +29,14 @@ ReaderOS Settings opens standard Android Settings. To remove ReaderOS, choose yo
 Use [Feedback](FEEDBACK.md) for questions, bug reports, device compatibility, and suggestions. [Customization](CUSTOMIZATION.md) explains how to fork, change the look or reader list, build, and sign a personal version. [Contributing](CONTRIBUTING.md) explains how to share improvements. The source is [MIT licensed](LICENSE), with a [third-party notice](THIRD_PARTY_NOTICES.md). Do not post serial numbers, passwords, personal screenshots, or unredacted logs.
 
 ReaderOS v1.0 is a completed community resource. Commercial reader launches have not all been physically verified. The [security and privacy notes](SECURITY_PRIVACY.md) describe local transfer and storage permissions.
+
+## ReaderOS Screenshots
+
+### Home
+![ReaderOS Home](docs/screenshots/home.png)
+
+### Reader Settings
+![ReaderOS Settings](docs/screenshots/settings.png)
+
+### Wi-Fi Book Transfer
+![ReaderOS Send Books](docs/screenshots/send-books.png)

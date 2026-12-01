@@ -25,3 +25,14 @@ ReaderOS Settings can also open **Android system Settings**. To return to ordina
 ## Real screen captures
 
 The tutorial requires actual v1.0 device screenshots before this section can illustrate Home, reader selection, and Send Books. No generated render is presented as a device capture. If you contribute screenshots, remove personal book titles, Wi-Fi addresses, pairing codes, and device identifiers first.
+
+## Interface Gallery
+
+### Home
+![ReaderOS Home](docs/screenshots/home.png)
+
+### Reader Settings
+![ReaderOS Settings](docs/screenshots/settings.png)
+
+### Send Books
+![ReaderOS Send Books — transfer details redacted](docs/screenshots/send-books.png)
