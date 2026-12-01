@@ -47,7 +47,7 @@ ReaderOS Simplified is free. You can support it by starring this repository, sha
 
 I am open to discussing collaborations that help bring affordable, reading-focused devices to more people, including manufacturer or retailer partnerships, hardware integration and compatibility testing, customized Android experiences, factory installation and onboarding, commercial development and technical support, official project branding, and content or product partnerships through dals_vibes. The existing code remains available for commercial use under the MIT license.
 
-A private business contact channel has not yet been published. Please wait for the creator to add one before sending a confidential proposal; public issues and Discussions are for community conversation.
+For commercial inquiries, manufacturer partnerships, sponsorships, and collaborations, contact dals_vibes at [dals.vibes.business@gmail.com](mailto:dals.vibes.business@gmail.com). For technical feedback and community support, use [Feedback and community help](docs/FEEDBACK.md).
 
 ## Documentation
 
